@@ -51,9 +51,6 @@ const ArticlePage = ({ username, title }: ArticlePageProps) => {
   const [registerModal, setRegisterModal] = useState(false);
 
   const isProfileOwner = user?.username === decodedUsername;
-  console.log("isProfileOwner:", isProfileOwner);
-  console.log("user.username:", user?.username);
-  console.log("username:", decodedUsername);
 
   useEffect(() => {
     if (!user?.userId || !decodedUsername) return;

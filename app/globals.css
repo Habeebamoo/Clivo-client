@@ -84,7 +84,7 @@
 }
 
 .paragraph {
-  @apply mb-8 text-gray-600 font-roboto;
+  @apply mb-8 text-gray-800 font-roboto;
 }
 
 .paragraph a {
@@ -102,7 +102,7 @@
 }
 
 @utility ordered {
-  @apply mb-1 text-gray-600 font-roboto flex-start gap-1;
+  @apply mb-1 text-gray-800 font-jsans flex-start gap-1;
 }
 
 @utility bullet-cont {
@@ -114,7 +114,7 @@
 }
 
 @utility bullet {
-  @apply mb-1 text-gray-600 font-roboto flex-start gap-2;
+  @apply mb-1 text-gray-800 font-jsans flex-start gap-2;
 }
 
 @utility checklist-cont {
