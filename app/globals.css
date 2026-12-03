@@ -80,7 +80,7 @@
 }
 
 @utility header {
-  @apply mb-8 text-xl text-black font-roboto;
+  @apply mb-8 text-2xl text-black font-roboto;
 }
 
 .paragraph {
